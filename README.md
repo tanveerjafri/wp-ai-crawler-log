@@ -2,7 +2,7 @@
 
 See which of your pages ChatGPT, Claude, Perplexity and other AI crawlers actually read, which errors they get, and how many real visitors arrive from AI assistants.
 
-Google Search Console tells you how Google sees your site. Nothing in WordPress tells you how AI assistants see it. This plugin does, with no IP addresses stored and no external requests.
+Google Search Console shows how Google sees your site, but WordPress itself shows nothing about AI assistants. This plugin does, with no IP addresses stored and no external requests.
 
 ## What you see
 
